@@ -25,10 +25,4 @@
 12. Alvidrez, J., Castille, D., Laude-Sharp, M., Rosario, A., & Tabor, D. (2019). The National Institute on Minority Health and Health Disparities Research Framework. American journal of public health, 109(S1), S16–S20. https://doi.org/10.2105/AJPH.2018.304883 
 
 13. Jankowska, M. M., Gaulton, K., Knight, R., Patrick, K., & Sears, D. D. (2019). Neighborhoods to Nucleotides - Advances and gaps for an obesity disparities systems epidemiology model. Current epidemiology reports, 6(4), 476–485. https://doi.org/10.1007/s40471-019-00221-5 
-
-
-
  
-
- 
-<img width="4776" height="1125" alt="image" src="https://github.com/user-attachments/assets/2b3a7e39-e10a-4c05-a55c-fac94e74ddf9" />
